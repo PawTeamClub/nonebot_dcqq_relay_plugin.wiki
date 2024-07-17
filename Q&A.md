@@ -6,7 +6,7 @@
 
 # Q2: 撤回无法使用
 
-A2: 看[已知BUG列表第一条](#已知BUG列表)
+A2: 看[已知BUG列表第一条](https://github.com/PawTeamClub/nonebot_dcqq_relay_plugin/wiki/Bug%E5%88%97%E8%A1%A8-%E2%80%90-Bug-list#1-discord%E6%92%A4%E5%9B%9Eonebot%E6%B6%88%E6%81%AF%E5%BC%82%E5%B8%B8-lagrangeonebotlagrangecore%E7%9A%84bug)
 
 # Q3: 为何不做多QQ群多频道转发
 
