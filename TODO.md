@@ -7,3 +7,4 @@
 3. 寻找除了`get_group_file_url`以外其他的转发群文件方法
 4. 针对discord表情有的时候会直接变成链接的问题
    - 执行在CreateMessagesEvent的图片在UpdateMessagesEvent才会真正获取直链
+5. 针对Discord重新编辑消息的时候撤回并重新发送修改的消息
